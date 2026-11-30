@@ -22,6 +22,10 @@
 
 ---
 
+## V1 Field Manual
+
+[Open the technical field manual](https://arxhsz.github.io/Project-Skull-Breaker-v1/) (GitHub Pages must be enabled from `main` / `docs`). The manual covers V1 hardware, actual menu inventory, known issues, source-derived interface previews, screensavers and build assets. V2 documentation and firmware are separate.
+
 ## Hardware
 
 | Component | Details |

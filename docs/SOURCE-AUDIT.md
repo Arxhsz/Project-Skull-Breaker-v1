@@ -1,0 +1,3 @@
+# V1 source audit
+
+Source revision: 264ecca35697c5b839ef7a9e96b13158d645f4fc. Reviewed platformio.ini, partition table, README, system_runtime.cpp, ui_controller.cpp, storage_controller.cpp, app_state.h and system_types.h. Menu labels are extracted from 19 arrays. The browser is not connected to RF hardware. The source snapshot includes conflicting icon arrays (some arrays longer/shorter than menus), unverified additional radio pins, known regressions and unreachable/extra enum modes; the documentation distinguishes those from confirmed menu entries. The classic GFX glyph bank is upstream version 1.11.11; the firmware dependency itself is unpinned. No physical test, build, exact framebuffer capture or browser visual verification was performed. No firmware changed.
